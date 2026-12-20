@@ -54,7 +54,7 @@
 		}
 
 		// Avatar shape
-		img,
+		img:not([class*='avatarDecoration']),
 		&.avatar_J1Adu_ {
 			border-radius: var(--rs-avatar-shape);
 		}
@@ -171,7 +171,7 @@
 				height: 80px;
 				stroke-width: var(--rs-medium-width);
 			}
-			img {
+			img:not([class*='avatarDecoration']) {
 				clip-path: inset(
 					calc(var(--rs-medium-spacing) + 1px) calc(var(--rs-medium-spacing) + 1px) round
 						var(--rs-avatar-shape)
@@ -193,7 +193,7 @@
 				stroke-width: var(--rs-large-width);
 				pointer-events: none;
 			}
-			img {
+			img:not([class*='avatarDecoration']) {
 				clip-path: inset(
 					calc(var(--rs-large-spacing) + 1px) calc(var(--rs-large-spacing) + 1px) round
 						var(--rs-avatar-shape)
@@ -205,7 +205,7 @@
 		&:not([style*='80px;'], [style*='120px;'], [style*='16px'])
 			> svg
 			> foreignObject:not(:only-child)
-			img {
+			img:not([class*='avatarDecoration']) {
 			clip-path: inset(
 				calc(var(--rs-small-spacing) + 1px) calc(var(--rs-small-spacing) + 1px) round
 					var(--rs-avatar-shape)
