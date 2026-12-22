@@ -46,7 +46,7 @@
   x: calc(var(--rs-members-width, 30px) / 2 - 2px);
   y: calc(var(--rs-members-width, 30px) / 2);
 }
-#app-mount .wrapper_XpIUHy img, #app-mount .wrapper_XpIUHy.avatar_J1Adu_ {
+#app-mount .wrapper_XpIUHy img:not([class*=avatarDecoration]), #app-mount .wrapper_XpIUHy.avatar_J1Adu_ {
   border-radius: var(--rs-avatar-shape);
 }
 #app-mount .wrapper_XpIUHy svg[width="25"][height="15"] > rect {
@@ -123,7 +123,7 @@
   height: 80px;
   stroke-width: var(--rs-medium-width);
 }
-#app-mount .wrapper_XpIUHy[style*="80px"] img {
+#app-mount .wrapper_XpIUHy[style*="80px"] img:not([class*=avatarDecoration]) {
   clip-path: inset(calc(var(--rs-medium-spacing) + 1px) calc(var(--rs-medium-spacing) + 1px) round var(--rs-avatar-shape));
 }
 #app-mount .wrapper_XpIUHy[style*="120px"] rect {
@@ -132,10 +132,10 @@
   stroke-width: var(--rs-large-width);
   pointer-events: none;
 }
-#app-mount .wrapper_XpIUHy[style*="120px"] img {
+#app-mount .wrapper_XpIUHy[style*="120px"] img:not([class*=avatarDecoration]) {
   clip-path: inset(calc(var(--rs-large-spacing) + 1px) calc(var(--rs-large-spacing) + 1px) round var(--rs-avatar-shape));
 }
-#app-mount .wrapper_XpIUHy:not([style*="80px;"], [style*="120px;"], [style*="16px"]) > svg > foreignObject:not(:only-child) img {
+#app-mount .wrapper_XpIUHy:not([style*="80px;"], [style*="120px;"], [style*="16px"]) > svg > foreignObject:not(:only-child) img:not([class*=avatarDecoration]) {
   clip-path: inset(calc(var(--rs-small-spacing) + 1px) calc(var(--rs-small-spacing) + 1px) round var(--rs-avatar-shape));
 }
 #app-mount .wrapper_XpIUHy[style="width: 16px; height: 16px;"] rect {
